@@ -3,7 +3,7 @@ package ScreenMatch_Teste;
 public class Main {
     static void main(String[] args) {
         System.out.println("Esse é o Sreen Match");
-        System.out.println("Filme: Divertidamente");;
+        System.out.println("screenmatch.modelos.Filme: Divertidamente");;
 
         int ano = 2022;
         System.out.println("Ano de Lançamento " + ano);
@@ -15,7 +15,7 @@ public class Main {
 
         String sinopse;
         sinopse = """
-                Filme legal eu amo mto gag
+                screenmatch.modelos.Filme legal eu amo mto gag
                 Ansiedade tudo alegria nadinha
                 alegria: ogra
                 ansiedade: prin
