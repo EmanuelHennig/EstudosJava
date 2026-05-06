@@ -1,4 +1,4 @@
-package screenmatch.modelos;
+package br.com.alura.screenmatch.modelos;
 
 public class Titulo {
     private String nome;
@@ -41,8 +41,8 @@ public class Titulo {
     }
 
     public void exibeFichaTecnica(){
-        System.out.println("Nome do screenmatch.modelos.Filme: " + nome);
-        System.out.println("Duração do screenmatch.modelos.Filme: " + duracaoEmMinutos + " minutos");
+        System.out.println("Nome do Filme: " + nome);
+        System.out.println("Duração do Filme: " + duracaoEmMinutos + " minutos");
         System.out.println("Ano de Lançamento: " + anoDeLancamento);
         System.out.println("Avaliações Feitas: " + totalAvaliacao);
     }
